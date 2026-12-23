@@ -20,7 +20,7 @@ Connect AI agents (e.g. Claude, ChatGPT, custom agents) directly to NORM3D's clo
 
 This is a **hosted remote MCP server** (no local Docker or Python installation needed).
 
-* **Remote MCP URL:** `https://mcp.norm3d.com`
+* **Remote MCP URL:** `https://mcp.norm3d.com/mcp`
 * **Transport:** Streamable HTTP
 * **Authentication:** OAuth 2.1
 
