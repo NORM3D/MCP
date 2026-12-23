@@ -1,0 +1,13 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.norm3d/mcp",
+  "title": "NORM3D MCP to process 3D data for AEC/BIM : from 3D point cloud to 3D digital mockup and 2D plans",
+  "description": "Generate automatically LOD200 digital mockup and 2D Plans with quality control from URL point cloud",
+  "version": "1.0.1",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.norm3d.com/mcp"
+    }
+  ]
+}
