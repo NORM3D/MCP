@@ -30,7 +30,7 @@ This is a **hosted remote MCP server** (no local Docker or Python installation n
 
 Once connected, you can instruct your AI assistant in natural language (e.g. ChatGPT):
 * *"Generate the LOD 200 digital mockup of the point clouds located at `https://example.com/point_cloud.rcs`"*
-* *"Here is the `database.xlsx` of several projects, run BIMAQ on each project. Generate a new .xlsx file with Append URL results on the right location"*
+* *"Here is the `database.xlsx` of several projects, run BIMAQ on each project. Generate a new .xlsx file with appending URL results on the right location"*
 
 On AI assistant with upload of big file capability:
 * *"Upload `building_floor1.e57` to NORM3D and run a SCAN2BIM reconstruction to generate an LOD 200 IFC file."*
